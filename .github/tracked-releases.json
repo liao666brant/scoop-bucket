@@ -5,11 +5,6 @@
     "manifest": "bucket/browserskill.json"
   },
   {
-    "name": "dingtalk-workspace-cli",
-    "repo": "DingTalk-Real-AI/dingtalk-workspace-cli",
-    "manifest": "bucket/dingtalk-workspace-cli.json"
-  },
-  {
     "name": "luvus",
     "repo": "RizRiyz/luvus",
     "manifest": "bucket/luvus.json"
