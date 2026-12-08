@@ -17,6 +17,7 @@ scoop bucket add liao666brant https://github.com/liao666brant/scoop-bucket
 | 软件 | 版本 | 描述 | 项目地址 |
 |---|---|---|---|
 | browserskill | 0.1.10 | 让可执行 Shell 命令的 AI Agent 操作已登录的 Chromium 浏览器 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
+| dingtalk-workspace-cli | [查看清单](bucket/dingtalk-workspace-cli.json) | 钉钉工作台命令行工具 | [DingTalk-Real-AI/dingtalk-workspace-cli](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli) |
 | luvus | 0.12.0 | AI 编程代理的使命控制中心 | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
 | nub | 0.7.5 | 快速一体化 Node.js 工具包 | [nubjs/nub](https://github.com/nubjs/nub) |
 
@@ -53,6 +54,15 @@ bsk install-skill
 ```powershell
 bsk status
 ```
+
+### dingtalk-workspace-cli
+
+```powershell
+scoop install dingtalk-workspace-cli
+dws version
+```
+
+运行 `dws auth login` 登录，所在组织需开通 CLI 访问权限。需要为 AI Agent 安装技能时，运行 `dws skill setup`。通过 `scoop update dingtalk-workspace-cli` 更新 CLI。[上游中文文档](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/blob/main/README_zh.md)
 
 ### nub
 

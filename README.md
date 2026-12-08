@@ -15,6 +15,7 @@ scoop bucket add liao666brant https://github.com/liao666brant/scoop-bucket
 | Package | Version | Description | Source |
 |---|---|---|---|
 | browserskill | 0.1.10 | Connect shell-capable AI agents to a real, logged-in Chromium browser. | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
+| dingtalk-workspace-cli | [Manifest](bucket/dingtalk-workspace-cli.json) | Command-line interface for DingTalk Workspace. | [DingTalk-Real-AI/dingtalk-workspace-cli](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli) |
 | luvus | 0.12.0 | Mission control for your AI agents. | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
 | nub | 0.7.5 | The fast all-in-one Node.js toolkit. | [nubjs/nub](https://github.com/nubjs/nub) |
 
@@ -32,6 +33,15 @@ After installation:
 bsk install-skill
 bsk status
 ```
+
+### dingtalk-workspace-cli
+
+```powershell
+scoop install dingtalk-workspace-cli
+dws version
+```
+
+Run `dws auth login` to sign in. Your organization must enable CLI access. To install the optional Agent Skills, run `dws skill setup`. Update the CLI with `scoop update dingtalk-workspace-cli`. [Upstream documentation](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli)
 
 ### nub
 
