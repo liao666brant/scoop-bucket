@@ -16,9 +16,10 @@ scoop bucket add liao666brant https://github.com/liao666brant/scoop-bucket
 
 | 软件 | 版本 | 描述 | 项目地址 |
 |---|---|---|---|
-| browserskill | 0.1.10 | 让可执行 Shell 命令的 AI Agent 操作已登录的 Chromium 浏览器 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
-| luvus | 0.12.0 | AI 编程代理的使命控制中心 | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
-| nub | 0.7.5 | 快速一体化 Node.js 工具包 | [nubjs/nub](https://github.com/nubjs/nub) |
+| browserskill | [查看清单](bucket/browserskill.json) | 让可执行 Shell 命令的 AI Agent 操作已登录的 Chromium 浏览器 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
+| fastsh | [查看清单](bucket/fastsh.json) | 为 AI 编程助手提供 Windows 命令执行和 MCP 服务 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) |
+| luvus | [查看清单](bucket/luvus.json) | AI 编程代理的使命控制中心 | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
+| nub | [查看清单](bucket/nub.json) | 快速一体化 Node.js 工具包 | [nubjs/nub](https://github.com/nubjs/nub) |
 
 ### browserskill
 
@@ -53,6 +54,14 @@ bsk install-skill
 ```powershell
 bsk status
 ```
+
+### fastsh
+
+```powershell
+scoop install fastsh
+```
+
+Scoop 会安装适用于 x64 或 ARM64 的命令行工具。如需配置 MCP 客户端，可先运行 `fastsh install --dry-run` 预览配置变更，再运行 `fastsh install` 应用变更。
 
 ### nub
 

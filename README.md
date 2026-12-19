@@ -14,9 +14,10 @@ scoop bucket add liao666brant https://github.com/liao666brant/scoop-bucket
 
 | Package | Version | Description | Source |
 |---|---|---|---|
-| browserskill | 0.1.10 | Connect shell-capable AI agents to a real, logged-in Chromium browser. | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
-| luvus | 0.12.0 | Mission control for your AI agents. | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
-| nub | 0.7.5 | The fast all-in-one Node.js toolkit. | [nubjs/nub](https://github.com/nubjs/nub) |
+| browserskill | [View manifest](bucket/browserskill.json) | Connect shell-capable AI agents to a real, logged-in Chromium browser. | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) |
+| fastsh | [View manifest](bucket/fastsh.json) | Windows command runner and MCP server for AI coding agents. | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) |
+| luvus | [View manifest](bucket/luvus.json) | Mission control for your AI agents. | [RizRiyz/luvus](https://github.com/RizRiyz/luvus) |
+| nub | [View manifest](bucket/nub.json) | The fast all-in-one Node.js toolkit. | [nubjs/nub](https://github.com/nubjs/nub) |
 
 ### browserskill
 
@@ -32,6 +33,14 @@ After installation:
 bsk install-skill
 bsk status
 ```
+
+### fastsh
+
+```powershell
+scoop install fastsh
+```
+
+Scoop installs the CLI for x64 or ARM64. To preview MCP configuration changes for detected clients, run `fastsh install --dry-run`. Run `fastsh install` to apply them.
 
 ### nub
 

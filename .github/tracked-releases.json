@@ -5,6 +5,11 @@
     "manifest": "bucket/browserskill.json"
   },
   {
+    "name": "fastsh",
+    "repo": "QwinkleTee/fastsh",
+    "manifest": "bucket/fastsh.json"
+  },
+  {
     "name": "luvus",
     "repo": "RizRiyz/luvus",
     "manifest": "bucket/luvus.json"
